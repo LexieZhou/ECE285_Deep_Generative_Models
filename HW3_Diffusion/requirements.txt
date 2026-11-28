@@ -1,0 +1,9 @@
+torch>=2.3
+torchvision>=0.18
+pytorch-ignite>=0.4.11
+scipy
+numpy
+pillow
+matplotlib
+tqdm
+kaggle
