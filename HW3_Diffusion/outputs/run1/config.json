@@ -1,0 +1,21 @@
+{
+  "data": "data/histo_64.npy",
+  "out_dir": "outputs/run1",
+  "steps": 80000,
+  "batch_size": 64,
+  "resume": false,
+  "LR": 0.0002,
+  "WARMUP": 1000,
+  "GRAD_CLIP": 1.0,
+  "EMA_DECAY": 0.9999,
+  "LOG_EVERY": 100,
+  "SAMPLE_EVERY": 5000,
+  "SAMPLE_STEPS": 100,
+  "FID_EVERY": 10000,
+  "FID_N": 2000,
+  "FID_STEPS": 50,
+  "CKPT_EVERY": 20000,
+  "GEN_BATCH": 250,
+  "N_BUCKETS": 4,
+  "SEED": 0
+}
