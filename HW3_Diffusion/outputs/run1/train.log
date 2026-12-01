@@ -809,3 +809,5 @@ step   79700 | epoch   996.2 | loss 0.0340 | grad 0.032 | lr 2.00e-04 |   5.2 it
 step   79800 | epoch   997.5 | loss 0.0314 | grad 0.037 | lr 2.00e-04 |   5.2 it/s | ETA 0.0 h
 step   79900 | epoch   998.8 | loss 0.0335 | grad 0.032 | lr 2.00e-04 |   5.2 it/s | ETA 0.0 h
 step   80000 | epoch  1000.0 | loss 0.0345 | grad 0.039 | lr 2.00e-04 |   5.2 it/s | ETA 0.0 h
+step   80000 | quick FID 0.0149, IS 3.073 (DDIM 50, n=2000)
+best quick FID 0.0140 -> outputs/run1/best.pt
